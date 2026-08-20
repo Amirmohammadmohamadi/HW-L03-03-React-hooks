@@ -21,14 +21,14 @@ function App() {
   }, [perPage]);
 
   const handleClick = () => {
-    setPerPage(perPage + 8);
+    setPerPage(prev => prev + 8);
     console.log(perPage);
   };
 
   return (
     <div className={styles.appWrapper}>
       <Header label="My Gallery" />
-      {!gallery.length ? <p>loading...</p> : <Gallery list={gallery} />}
+      {gallery.length!==0 ? <Gallery list={gallery}/> : <p className="mt-60">loading...</p>}
       <CustomButton label="See More..." onClick={handleClick} />
     </div>
   );

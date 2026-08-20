@@ -3,4 +3,18 @@
     padding-inline: 30px;
     display: grid;
     grid-template-columns: repeat(4,1fr);
+    grid-gap: 10px;
+}
+
+.image {
+    width: 100%;
+    height: 100% !important;
+    object-fit: cover;
+    border-radius: 5px;
+    box-shadow: 0 0 5px black;
+    transition: scale 200ms linear;
+
+    &:hover {
+        scale: 0.9;
+    }
 }

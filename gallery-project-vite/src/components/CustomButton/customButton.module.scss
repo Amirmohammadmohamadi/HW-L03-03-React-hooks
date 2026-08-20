@@ -1,0 +1,13 @@
+.button {
+    background: linear-gradient(to right , rgb(238, 156, 3) , rgb(252, 72, 102));
+    padding: 5px 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+    color: white;
+    font-weight: 800;
+    font-size: 20px;
+
+    &:hover {
+        cursor: pointer;
+    }
+}

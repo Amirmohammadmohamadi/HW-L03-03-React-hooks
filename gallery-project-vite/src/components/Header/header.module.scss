@@ -1,0 +1,23 @@
+.headerWrapper {
+    box-shadow: 0 5px 20px black;
+    padding-block: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 100;
+
+    h1 {
+        width: fit-content;
+        font-size: 30px;
+        font-weight: 700;
+        filter: drop-shadow(5px 0px 2px rgb(120, 120, 120));
+        letter-spacing: 2px;
+        background: linear-gradient(to right , rgb(238, 156, 3) , rgb(252, 72, 102));
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+}

@@ -1,0 +1,18 @@
+.listWrapper {
+    width: 100%;
+}
+
+tr {
+    border-bottom: 1.5px dashed #ccc;
+}
+
+td,
+th {
+    text-align: left;
+    padding-right: 30px;
+    padding-block: 6px;
+}
+
+.withoutBorder {
+    border: none !important;
+}

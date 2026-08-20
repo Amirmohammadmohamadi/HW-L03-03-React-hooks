@@ -1,0 +1,23 @@
+.button {
+    padding: 10px 30px;
+    font-weight: 600;
+    color: white;
+    border-radius: 5px;
+
+    &:hover {
+        cursor: pointer;
+        box-shadow: 0 0 5px black;
+        background-color: rgb(91, 91, 91);
+    }
+}
+
+.primary {
+    @extend .button;
+    background-color: black;
+}
+
+.secondry {
+    @extend .button;
+    background-color: red;
+    padding: 3px 15px;
+}

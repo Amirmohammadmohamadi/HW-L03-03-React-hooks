@@ -1,0 +1,16 @@
+.input {
+    outline: none;
+    border: 1.5px dashed #ccc;
+    border-radius: 5px;
+    padding: 10px 5px;
+
+    &::placeholder{
+        font-size: 12px;
+    }
+
+    &:focus {
+        border-style: solid;
+        border-width: 1.5px;
+        border-color: rgb(135, 135, 135);
+    }
+}
